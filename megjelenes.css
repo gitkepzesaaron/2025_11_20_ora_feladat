@@ -1,0 +1,10 @@
+#karl picture img, #henry picture img{
+    width: 100px;
+    height: auto;
+}
+
+figure img{
+    height: 200px;
+    width: auto;
+}
+
